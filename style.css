@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1a2b;
+  color: #e6f0ff;
+}
+
+#app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.status {
+  display: flex;
+  gap: 16px;
+  font-weight: 600;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  background: #0f2a44;
+  border: 2px solid #2c4f7c;
+  border-radius: 8px;
+  margin: 12px 0 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #1b73e8;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #155dbb;
+}
